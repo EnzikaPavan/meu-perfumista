@@ -1,0 +1,304 @@
+{
+  "atualizado_em": "2026-12-02",
+  "perfumes": [
+    {
+      "n": "Coral Fantasy",
+      "lo": 20,
+      "hi": 30,
+      "hum": 1,
+      "dn": [
+        2,
+        1
+      ],
+      "o": {
+        "dia": 3,
+        "trab": 2,
+        "enc": 2,
+        "formal": 0,
+        "festa": 1,
+        "esporte": 1
+      },
+      "util": 7,
+      "sp": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": "Invictus Victory",
+      "lo": 8,
+      "hi": 22,
+      "hum": 0,
+      "dn": [
+        0,
+        2
+      ],
+      "o": {
+        "dia": 0,
+        "trab": 0,
+        "enc": 2,
+        "formal": 1,
+        "festa": 3,
+        "esporte": 0
+      },
+      "util": 4,
+      "sp": [
+        2,
+        3
+      ]
+    },
+    {
+      "n": "212 VIP Black",
+      "lo": 8,
+      "hi": 22,
+      "hum": 0,
+      "dn": [
+        0,
+        2
+      ],
+      "o": {
+        "dia": 0,
+        "trab": 0,
+        "enc": 1,
+        "formal": 0,
+        "festa": 3,
+        "esporte": 0
+      },
+      "util": 4,
+      "sp": [
+        2,
+        3
+      ]
+    },
+    {
+      "n": "CK Be",
+      "lo": 22,
+      "hi": 35,
+      "hum": 2,
+      "dn": [
+        2,
+        0
+      ],
+      "o": {
+        "dia": 3,
+        "trab": 2,
+        "enc": 0,
+        "formal": 0,
+        "festa": 0,
+        "esporte": 3
+      },
+      "util": 7,
+      "sp": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": "Dior Homme 2020",
+      "lo": 12,
+      "hi": 30,
+      "hum": 1,
+      "dn": [
+        2,
+        1
+      ],
+      "o": {
+        "dia": 2,
+        "trab": 3,
+        "enc": 2,
+        "formal": 3,
+        "festa": 0,
+        "esporte": 0
+      },
+      "util": 9,
+      "sp": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": "The Most Wanted Intense",
+      "lo": 8,
+      "hi": 22,
+      "hum": 0,
+      "dn": [
+        0,
+        2
+      ],
+      "o": {
+        "dia": 0,
+        "trab": 0,
+        "enc": 3,
+        "formal": 1,
+        "festa": 3,
+        "esporte": 0
+      },
+      "util": 5,
+      "sp": [
+        2,
+        3
+      ]
+    },
+    {
+      "n": "Eros Flame",
+      "lo": 14,
+      "hi": 27,
+      "hum": 1,
+      "dn": [
+        1,
+        2
+      ],
+      "o": {
+        "dia": 2,
+        "trab": 1,
+        "enc": 3,
+        "formal": 1,
+        "festa": 3,
+        "esporte": 0
+      },
+      "util": 7,
+      "sp": [
+        2,
+        3
+      ]
+    },
+    {
+      "n": "Erba Pura",
+      "lo": 16,
+      "hi": 30,
+      "hum": 1,
+      "dn": [
+        1,
+        2
+      ],
+      "o": {
+        "dia": 1,
+        "trab": 0,
+        "enc": 3,
+        "formal": 2,
+        "festa": 2,
+        "esporte": 0
+      },
+      "util": 6,
+      "sp": [
+        2,
+        3
+      ]
+    },
+    {
+      "n": "Green Stravaganza",
+      "lo": 22,
+      "hi": 35,
+      "hum": 2,
+      "dn": [
+        2,
+        0
+      ],
+      "o": {
+        "dia": 3,
+        "trab": 3,
+        "enc": 1,
+        "formal": 1,
+        "festa": 0,
+        "esporte": 2
+      },
+      "util": 8,
+      "sp": [
+        4,
+        4
+      ]
+    },
+    {
+      "n": "Green Savage",
+      "lo": 20,
+      "hi": 32,
+      "hum": 2,
+      "dn": [
+        2,
+        0
+      ],
+      "o": {
+        "dia": 3,
+        "trab": 2,
+        "enc": 1,
+        "formal": 0,
+        "festa": 0,
+        "esporte": 2
+      },
+      "util": 7,
+      "sp": [
+        4,
+        5
+      ]
+    },
+    {
+      "n": "Blue Spirit",
+      "lo": 18,
+      "hi": 30,
+      "hum": 1,
+      "dn": [
+        1,
+        2
+      ],
+      "o": {
+        "dia": 2,
+        "trab": 1,
+        "enc": 2,
+        "formal": 0,
+        "festa": 3,
+        "esporte": 1
+      },
+      "util": 6,
+      "sp": [
+        3,
+        4
+      ]
+    },
+    {
+      "n": "Cebolinha",
+      "lo": 20,
+      "hi": 34,
+      "hum": 2,
+      "dn": [
+        2,
+        0
+      ],
+      "o": {
+        "dia": 3,
+        "trab": 1,
+        "enc": 1,
+        "formal": 0,
+        "festa": 0,
+        "esporte": 3
+      },
+      "util": 7,
+      "sp": [
+        5,
+        5
+      ]
+    },
+    {
+      "n": "Paradigme",
+      "lo": 12,
+      "hi": 28,
+      "hum": 1,
+      "dn": [
+        2,
+        2
+      ],
+      "o": {
+        "dia": 2,
+        "trab": 3,
+        "enc": 3,
+        "formal": 3,
+        "festa": 1,
+        "esporte": 0
+      },
+      "util": 9,
+      "sp": [
+        3,
+        3
+      ]
+    }
+  ]
+}
