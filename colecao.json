@@ -186,29 +186,6 @@
       ]
     },
     {
-      "n": "Green Stravaganza",
-      "lo": 22,
-      "hi": 35,
-      "hum": 2,
-      "dn": [
-        2,
-        0
-      ],
-      "o": {
-        "dia": 3,
-        "trab": 3,
-        "enc": 1,
-        "formal": 1,
-        "festa": 0,
-        "esporte": 2
-      },
-      "util": 8,
-      "sp": [
-        4,
-        4
-      ]
-    },
-    {
       "n": "Green Savage",
       "lo": 20,
       "hi": 32,
@@ -275,6 +252,31 @@
       "sp": [
         5,
         5
+      ]
+    }
+  ],
+  "aguardando": [
+    {
+      "n": "Green Stravaganza",
+      "lo": 22,
+      "hi": 35,
+      "hum": 2,
+      "dn": [
+        2,
+        0
+      ],
+      "o": {
+        "dia": 3,
+        "trab": 3,
+        "enc": 1,
+        "formal": 1,
+        "festa": 0,
+        "esporte": 2
+      },
+      "util": 8,
+      "sp": [
+        4,
+        4
       ]
     },
     {
