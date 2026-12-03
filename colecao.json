@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-03",
   "perfumes": [
     {
       "n": "Coral Fantasy",
@@ -16,7 +16,8 @@
         "enc": 2,
         "formal": 0,
         "festa": 1,
-        "esporte": 1
+        "esporte": 1,
+        "rest": 2
       },
       "util": 7,
       "sp": [
@@ -39,7 +40,8 @@
         "enc": 2,
         "formal": 1,
         "festa": 3,
-        "esporte": 0
+        "esporte": 0,
+        "rest": 1
       },
       "util": 4,
       "sp": [
@@ -62,7 +64,8 @@
         "enc": 1,
         "formal": 0,
         "festa": 3,
-        "esporte": 0
+        "esporte": 0,
+        "rest": 0
       },
       "util": 4,
       "sp": [
@@ -85,7 +88,8 @@
         "enc": 0,
         "formal": 0,
         "festa": 0,
-        "esporte": 3
+        "esporte": 3,
+        "rest": 1
       },
       "util": 7,
       "sp": [
@@ -108,7 +112,8 @@
         "enc": 2,
         "formal": 3,
         "festa": 0,
-        "esporte": 0
+        "esporte": 0,
+        "rest": 3
       },
       "util": 9,
       "sp": [
@@ -131,7 +136,8 @@
         "enc": 3,
         "formal": 1,
         "festa": 3,
-        "esporte": 0
+        "esporte": 0,
+        "rest": 1
       },
       "util": 5,
       "sp": [
@@ -154,7 +160,8 @@
         "enc": 3,
         "formal": 1,
         "festa": 3,
-        "esporte": 0
+        "esporte": 0,
+        "rest": 2
       },
       "util": 7,
       "sp": [
@@ -177,7 +184,8 @@
         "enc": 3,
         "formal": 2,
         "festa": 2,
-        "esporte": 0
+        "esporte": 0,
+        "rest": 2
       },
       "util": 6,
       "sp": [
@@ -200,7 +208,8 @@
         "enc": 1,
         "formal": 0,
         "festa": 0,
-        "esporte": 2
+        "esporte": 2,
+        "rest": 1
       },
       "util": 7,
       "sp": [
@@ -223,7 +232,8 @@
         "enc": 2,
         "formal": 0,
         "festa": 3,
-        "esporte": 1
+        "esporte": 1,
+        "rest": 1
       },
       "util": 6,
       "sp": [
@@ -246,7 +256,8 @@
         "enc": 1,
         "formal": 0,
         "festa": 0,
-        "esporte": 3
+        "esporte": 3,
+        "rest": 1
       },
       "util": 7,
       "sp": [
@@ -271,7 +282,8 @@
         "enc": 1,
         "formal": 1,
         "festa": 0,
-        "esporte": 2
+        "esporte": 2,
+        "rest": 2
       },
       "util": 8,
       "sp": [
@@ -294,7 +306,8 @@
         "enc": 3,
         "formal": 3,
         "festa": 1,
-        "esporte": 0
+        "esporte": 0,
+        "rest": 3
       },
       "util": 9,
       "sp": [
